@@ -26,7 +26,27 @@ GET http://localhost:8080/users/me
 ## Logout a user (Needs token)
 POST http://localhost:8080/users/logout
 
+
+***
+
 ### How to send token
 Send token in "Authorization Header" to authenticate user
 
 `Authorization Bearer token`
+
+
+***
+
+## Create a game
+POST http://localhost:8080/games/create
+
+`{
+    "rounds": "3"
+}`
+
+## Join a game
+POST http://localhost:8080/games/join
+
+`{
+    "code": "uniquekey"
+}`
