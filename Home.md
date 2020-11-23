@@ -4,8 +4,7 @@
 POST http://localhost:8080/users/register
 
 `{
-    "name": "username",
-    "email": "useremail@mail.com",
+    "name": "username (only letters and numbers)",
     "password": "userpassword"
 }`
 
@@ -15,7 +14,7 @@ This returns a JWT which is required for further operations.
 POST http://localhost:8080/users/login
 
 `{
-    "email": "useremail@mail.com",
+    "name": "username",
     "password": "userpassword"
 }`
 
